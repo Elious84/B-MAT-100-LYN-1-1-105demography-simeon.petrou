@@ -1,0 +1,19 @@
+#!/usr/bin/python3
+
+import math
+import sys
+
+def demography(av):
+    print("lol")
+
+def error():
+    nb = len(sys.argv)
+    if nb < 2:
+        exit(84)
+    id = sys.argv[1]
+    if id == "-h":
+        print("USAGE\n\t./105demography [code]+\nDESCRIPTION\n\tcode country code")
+        exit(0)
+    demography(sys.argv)
+
+error()
