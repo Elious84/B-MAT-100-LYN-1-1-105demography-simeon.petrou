@@ -4,7 +4,7 @@ import math
 import sys
 
 def demography(av):
-    print("lol")
+    print("pas le time")
 
 def error():
     nb = len(sys.argv)
